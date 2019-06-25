@@ -13,6 +13,8 @@ The principle is quite simple. Instead of completing right away, each experiment
 
 The good news is that once started, an experiment will automatically record data whenever it is scientifically valuable. And experiments will continue to do so even when it's not the currently active vessel. Put a probe in polar orbit for long enough, and it will run all experiments in all biomes. It might be slow, but it is automatic. You don't even have to look at it.
 
+**Tip: Don't get stuck on trying to complete an experiment all at once: having it active for x% of the required time will give you x% of the total science points.**
+
 There're two types of experiments:
 
 * __Experiments that produce data straight away__. This data should be stored on the vessel's hard drives or can be transmitted straight away. __Examples__: Crew Report, Temperature Scan, Telemetry Report, etc.
