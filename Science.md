@@ -36,4 +36,4 @@ Data transmission happens automatically from top to bottom, provided there's act
 
 ## Storage
 
-~...is limited, and the cramped storage will haunt you throughout the game. As the game progresses, experiments will yield more scientific value, but also more data, and hard drive sizes will grow accordingly. But still, you have to transmit when you can, as much as you can. Very soon it won't be possible to do more than one or two experiments without having to transmit.~ Until integration with procedural avionics is completed, all data drives will be unlimited. But, once done, you'll have to choose an appropriate storage amount for your missions' requirements! 
+...is limited, and the cramped storage will haunt you throughout the game. As the game progresses, experiments will yield more scientific value, but also more data, and hard drive sizes will grow accordingly. But still, you have to transmit when you can, as much as you can. Very soon it won't be possible to do more than one or two experiments without having to transmit. You'll have to choose an appropriate storage amount for your missions' requirements! 
