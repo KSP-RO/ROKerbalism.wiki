@@ -30,6 +30,25 @@ The part unlocks are separate from the process requirements: the Chemical Plant 
 | Water Electrolysis | Near Future Life Support and ISRU (`lifeSupportNF`) | ElectricCharge: 0.178486<br>Water: 0.000011248 | Hydrogen: 0.014<br>Oxygen: 0.007 |
 | Sabatier Process | Advanced Life Support and ISRU (`advancedLifeSupport`) | ElectricCharge: 0.8<br>CarbonDioxide: 0.0172683775<br>Hydrogen: 0.064721246 | Water: 0.0000259988<br>LqdMethane: 0.0000271941 |
 
+## Liquifier
+
+The Liquifier part unlocks at Advanced Life Support and ISRU (`advancedLifeSupport`). The Liquefaction Array uses the same setups and unlocks at Near Future Life Support and ISRU (`lifeSupportNF`).
+
+| Process or setup | Required tech | Inputs (units/s) | Outputs (units/s) |
+|---|---|---|---|
+| LOX to GOX Converter | Early Life Support (`earlyLifeSupport`) | LqdOxygen: 0.0000154599<br>ElectricCharge: 0.00467 | Oxygen: 0.0125104279 |
+| GOX to LOX Converter | Advanced Life Support and ISRU (`advancedLifeSupport`) | Oxygen: 0.0504<br>ElectricCharge: 0.334 | LqdOxygen: 0.00006228235886 |
+| LH2 to GH2 Converter | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdHydrogen: 0.001325490486<br>ElectricCharge: 0.294 | Hydrogen: 1.044616251 |
+| GH2 to LH2 Converter | Advanced Life Support and ISRU (`advancedLifeSupport`) | Hydrogen: 0.042<br>ElectricCharge: 0.08835372 | LqdHydrogen: 0.00005329287227 |
+| LCH4 to GCH4 Converter | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdMethane: 0.0000469913<br>ElectricCharge: 0.00760 | Methane: 0.027894 |
+| GCH4 to LCH4 Converter | Advanced Life Support and ISRU (`advancedLifeSupport`) | Methane: 0.027894<br>ElectricCharge: 0.06127 | LqdMethane: 0.0000469913 |
+| RP-1 Burning LOX Vaporizer | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdOxygen: 0.125416<br>RP-1: 0.000998017 | Oxygen: 100 |
+| RG-1 Burning LOX Vaporizer | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdOxygen: 0.125416<br>RG-1: 0.000966867 | Oxygen: 100 |
+| Syntin Burning LOX Vaporizer | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdOxygen: 0.125416<br>Syntin: 0.000946416 | Oxygen: 100 |
+| Ethanol75 Burning LOX Vaporizer | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdOxygen: 0.125679<br>Ethanol75: 0.00198396 | Oxygen: 100 |
+| CH4 Burning LOX/LCH4 Vaporizer | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdOxygen: 0.0740491<br>LqdMethane: 0.0709100 | Oxygen: 58.74<br>Methane: 41.26 |
+| H2 Burning LOX/LH2 Vaporizer | Advanced Life Support and ISRU (`advancedLifeSupport`) | LqdOxygen: 0.0340316<br>LqdHydrogen: 0.0964855 | Oxygen: 26.31<br>Hydrogen: 73.69 |
+
 ## Notes
 
 - Atmospheric CO2 filter/pump setups harvest CarbonDioxide from the local atmosphere rather than consuming stored CarbonDioxide. Their listed capture rates are configured base rates and may be limited by atmospheric conditions; ElectricCharge is consumed at the listed rate.
